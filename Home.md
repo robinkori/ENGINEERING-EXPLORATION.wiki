@@ -1,8 +1,6 @@
-Welcome to the Team- wiki!
+# Course Project
+## Team-14
+### Human Arm Mimicing Bot
 
-# Hello Github
-
-## what's going on?
-
-### let's play a game
+Introduction
 
