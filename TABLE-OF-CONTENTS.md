@@ -1,7 +1,7 @@
 |Sl.No|Electrical Components|Mechanical Components|Mechanism|Links|
 |-----|---------------------|---------------------|---------|-----|
 |01|Arduino Board|Nylon Thread||https://www.youtube.com/watch?v=bYcbU8aQ2Js&list=LL&index=1&pp=gAQBiAQB
-|02|Micro Controller|Connecting Wires||
+|02|Micro Controller|Connecting Wires||https://b2600043.smushcdn.com/2600043/wp-content/uploads/2019/07/Image-Showing-Movement-Pencil-Tool-Robotic-Arm-Fixed-Coordinate-Over-Worksheet.jpg?lossy=0&strip=1&webp=1
 |03|Servo Motors|Axle||https://youtu.be/Q9JOKQaIR1w?list=LL
 |04|Sensors|Dual Axis Joystick Module||
 |05|Integrated Circuits|Gear||
